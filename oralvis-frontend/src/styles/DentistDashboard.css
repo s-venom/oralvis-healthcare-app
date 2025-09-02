@@ -1,0 +1,61 @@
+/* src/styles/DentistDashboard.css */
+.viewer-container {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin: 20px auto;
+}
+
+.viewer-container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.viewer-container th, .viewer-container td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.viewer-container th {
+  background-color: #3498db;
+  color: white;
+}
+
+.viewer-container img {
+  width: 50px;
+  height: auto;
+  border-radius: 5px;
+}
+
+.viewer-container button {
+  margin-right: 10px;
+  padding: 8px 16px;
+}
+
+.viewer-container button:nth-child(2) {
+  background-color: #2ecc71;
+}
+
+.viewer-container button:nth-child(2):hover {
+  background-color: #27ae60;
+}
+
+@media (max-width: 768px) {
+  .viewer-container table {
+    font-size: 14px;
+  }
+
+  .viewer-container img {
+    width: 40px;
+  }
+
+  .viewer-container button {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+}
+
+
